@@ -1,59 +1,55 @@
-# 👋 Hi, I'm Sumit Joshi
+# Hi, I'm Sumit Joshi
 
-**Cloud Developer | Python Enthusiast | Flutter Explorer | IBM Consultant**  
-Mumbai, India 🇮🇳
-
----
-
-🚀 I’m a passionate technologist building scalable cloud-native solutions and elegant web apps.  
-Currently working at **IBM** as a Cloud Administrator, I bring together modern tools and an eye for simplicity to deliver impactful experiences.
+**SAP HANA Basis Consultant @ IBM | S/4HANA • RISE • BTP • Cloud Integration**
+Building toward Product Engineering with Python & AI · Mumbai, India
 
 ---
 
-## 🔧 Tech Stack & Interests
+SAP HANA Basis Consultant at IBM since January 2022, and a senior member of the SAP Basis team for a large enterprise client. I support production landscapes across SAP S/4HANA, RISE with SAP, SAP HANA, SAP BTP and SAP Cloud Integration, taking ownership of issues through to resolution.
 
-- **Languages:** Python, Dart, JavaScript  
-- **Frameworks:** Flutter, Node.js  
-- **Cloud Platforms:** IBM Cloud, AWS  
-- **DevOps:** Docker, GitHub Actions  
-- **Interests:** Blockchain, UI/UX, Open Source
+My work spans S/4HANA migrations and upgrades (1709 → RISE 2021, 2021 → 2025), PI/PO to Cloud Integration migration, kernel and add-on upgrades, root cause analysis, monitoring and performance optimisation.
+
+Alongside enterprise systems, I build software — and I'm building Python and AI skills toward a longer-term goal in Product Engineering.
 
 ---
 
-## 📂 Featured Project
+## Tech Stack
 
-### [🌐 sumitjoshi.dev](https://sumitjoshi.dev)
-A modular portfolio built using Flutter Web, deployed via GitHub Pages.  
-🔗 Integrates adaptive layouts, resume download, and scroll-linked animations.  
-➡️ [View Source Code](https://github.com/sumit311998/sumitjoshi-portfolio-source)
-
----
-
-## 📜 Certifications
-
-- ✅ IBM Cloud Essentials  
-- ✅ IBM Garage & Consulting Way  
-- ✅ Python (NumPy, Pandas, Matplotlib)  
-- ✅ Flutter with Dart  
-- ✅ Automotive Insights – Bronze
+- **Enterprise:** SAP Basis, SAP HANA, SAP S/4HANA, RISE with SAP, SAP BTP, SAP Cloud Integration, SAP PI/PO
+- **Languages:** Python, Dart
+- **Frameworks:** Flutter
+- **Tools:** Git, GitHub Actions
 
 ---
 
-## 🛠️ What I’m Currently Doing
+## Featured Projects
 
-- 💡 Exploring Progressive Web Apps (PWA) with Flutter  
-- 📊 Integrating analytics & performance insights into personal projects  
-- ⚙️ Automating deployment pipelines between source & live environments  
-- 📖 Sharing insights through code & building for scale
+### [sumitjoshi.dev](https://sumitjoshi.dev)
+My portfolio — hand-coded in modular Flutter/Dart, dark theme, deployed via GitHub Pages, with resume download and certification wall.
 
----
+### IoT SmartDoor
+Blockchain-based IoT smart entrance system. Australian Innovation Patent **AU 2021102777**, issued May 23, 2021.
 
-## 📫 Connect with Me
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/sumit-joshi)  
-- 📧 sumit311998@gmail.com  
-- 🌐 [Portfolio](https://sumitjoshi.dev)
+### Gmail Cleaner – Sovereign Edition
+Chrome extension for taking control of your inbox — scan, review and clean threads under your own account.
 
 ---
 
-_“Passion. Persistence. Patience.” – My three pillars to solving real-world problems with code._
+## Certifications
+
+- SAP Certified Associate – SAP S/4HANA System Administration
+- SAP Certified – Positioning AI in the Autonomous Enterprise
+- IBM Generative & Agentic AI Foundation
+- IBM Certified Advocate – Cloud v2
+
+---
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/sumit-joshi-/)
+- [Portfolio](https://sumitjoshi.dev)
+- sumit311998@gmail.com
+
+---
+
+_"Passion. Persistence. Patience."_
